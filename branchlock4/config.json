@@ -1,0 +1,45 @@
+{
+  "input": "path/to/your/input.jar",
+  "output": "path/to/your/output-obfuscated.jar",
+  "libraries": [
+    // Add paths to any library JARs your application depends on, e.g., "libs/kotlin-stdlib.jar"
+  ],
+  "demo": false,
+  "android": false,
+  "debug_mode": false,
+  "tasks": {
+    "references": {
+      "enabled": true,
+      "exclude": [
+        // Classes to exclude from reference obfuscation, e.g., "com.example.Main"
+      ],
+      "include": [
+        // Classes to specifically include if previously excluded
+      ]
+    },
+    "string_encryption": {
+      "enabled": true
+    },
+    "flow_obfuscation": {
+      "enabled": true
+    }
+    // Add more tasks as needed. Check documentation for available tasks.
+  },
+  "general": {
+    "name_iterator": "alphanumeric",
+    "remove_empty_directories": true,
+    "no_watermark": false,
+    "no_compress": false,
+    "target_version": 61,  // Java 17, adjust to your target JVM version
+    "disable_class_limit": false,
+    "random_seed": null,
+    "load_inner_jars": true,
+    "include": [
+      // Global include patterns
+    ],
+    "exclude": [
+      // Global exclude patterns, e.g., "java.**", "javax.**"
+    ]
+  }
+}
+

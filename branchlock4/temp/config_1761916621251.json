@@ -1,0 +1,21 @@
+{
+  "input": "C:\\Users\\benfe\\Desktop\\BranchLock\\branchlock_obf\\branchlock4\\uploads\\1761916621209.jar",
+  "output": "C:\\Users\\benfe\\Desktop\\BranchLock\\branchlock_obf\\branchlock4\\outputs\\obfuscated_1761916621209.jar",
+  "libraries": [],
+  "demo": false,
+  "android": false,
+  "debug_mode": false,
+  "tasks": {},
+  "general": {
+    "name_iterator": "alphanumeric",
+    "remove_empty_directories": true,
+    "no_watermark": false,
+    "no_compress": false,
+    "target_version": 61,
+    "disable_class_limit": false,
+    "random_seed": null,
+    "load_inner_jars": true,
+    "include": [],
+    "exclude": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "input": "C:\\Users\\benfe\\Desktop\\BranchLock\\branchlock_obf\\branchlock4\\uploads\\1763817040245.jar",
+  "output": "C:\\Users\\benfe\\Desktop\\BranchLock\\branchlock_obf\\branchlock4\\outputs\\obfuscated_1763817040245.jar",
+  "libraries": [],
+  "demo": false,
+  "android": false,
+  "debug_mode": false,
+  "tasks": {
+    "strings": {
+      "enabled": true,
+      "min_length": -1
+    },
+    "numbers": {
+      "enabled": true,
+      "min_value": 1
+    }
+  },
+  "general": {
+    "name_iterator": "alphanumeric",
+    "remove_empty_directories": true,
+    "no_watermark": true,
+    "no_compress": false,
+    "target_version": 61,
+    "disable_class_limit": false,
+    "random_seed": "r5enz3a37ygip7o6d2tla",
+    "load_inner_jars": true,
+    "include": [],
+    "exclude": [
+      "my/custom/package/**",
+      "ezylang/**",
+      "samjakob/**",
+      "org/jetbrains/**",
+      "me/fergs/bstats/**",
+      "me/fergs/commandapi/**",
+      "me/tofaa/entitylib/**",
+      "gg/**",
+      "bombs/**",
+      "extensions/**",
+      "me/fergs/packages/**",
+      "com/**",
+      "org/**",
+      "me/fergs/enchantpackage2/managers/BlockChangeManager"
+    ]
+  }
+}
